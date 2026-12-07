@@ -8,7 +8,7 @@ Repository kolaborasi tim Analytic (Marketing Komunikasi Beasiswa) untuk mengump
 
 | Anggota | Username GitHub | Folder | Fokus / Topik Analisis |
 | :--- | :---: | :--- | :--- |
-| **Safitri Ning Tias** | `@initias16` | [`tias/`](./tias) | Pemetaan 11 Kampus Pesaing Solo Raya, Audit IG `@bsi_surakarta` & `solohitz.com`, serta PRD Portal Info Calon Mahasiswa |
+| **Safitri Ning Tias** | `@initias16` | [`Punya Tias/`](./Punya%20Tias) | Pemetaan 11 Kampus Pesaing Solo Raya, Audit IG `@bsi_surakarta` & `solohitz.com`, serta PRD Portal Info Calon Mahasiswa |
 | *(Nama Anggota 2)* | `@username` | `nama-folder/` | *(Isi topik analisis yang dikerjakan)* |
 | *(Nama Anggota 3)* | `@username` | `nama-folder/` | *(Isi topik analisis yang dikerjakan)* |
 
